@@ -1,4 +1,4 @@
-### 1 新增保存知识卡片
+### 1 新增保存章节
 
 > http://***.com/chapter/addChapter.json
 
