@@ -1,4 +1,6 @@
-### 1 新增章节信息
+
+
+### 1 新增保存知识卡片
 > http://***.com/chapter/addChapter.json
 - 参数
 
@@ -8,13 +10,13 @@ name| String| 是 | 名称
 parentId| Integer | 是 | 父级ID
 bookId| Integer | 是  | 练习本ID
 
-
 - 返回结果
 
  名称 | 类型 | 是否必须 | 描述 
 ------------ | ------------- | ------------- | ------------- 
+    |无
 
-
+ 
 - 示例
 
 ``` json
