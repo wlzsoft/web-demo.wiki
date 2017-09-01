@@ -6,7 +6,7 @@
 
  名称 | 类型 | 是否必须 | 描述 
 ------------ | ------------- | ------------- | ------------- 
-chapterJson| Integer | 是 | 章节JSON
+chapterJson| String | 是 | 章节JSON
 bookId | Integer | 是 | 练习本ID
 
 - 返回结果
@@ -36,8 +36,7 @@ bookId | Integer | 是 | 练习本ID
 
  名称 | 类型 | 是否必须 | 描述 
 ------------ | ------------- | ------------- | ------------- 
-id| Integer | 是 |主键ID
-name| String| 是 | 名称
+chapterJson| String| 是 | 章节JSON
 bookId| Integer | 是  | 练习本ID
 
 - 返回结果
