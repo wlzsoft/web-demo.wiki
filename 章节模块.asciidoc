@@ -6,8 +6,7 @@
 
  名称 | 类型 | 是否必须 | 描述 
 ------------ | ------------- | ------------- | ------------- 
-name | String| 是 | 名称
-parentId | Integer | 是 | 父级ID
+chapterJson| Integer | 是 | 章节JSON
 bookId | Integer | 是 | 练习本ID
 
 - 返回结果
@@ -29,35 +28,8 @@ bookId | Integer | 是 | 练习本ID
 }
 ```   
 
-### 2 删除章节信息
-> http://***.com/chapter/delChapter.json
 
-- 参数
-
- 名称 | 类型 | 是否必须 | 描述 | 备注
------------- | ------------- | ------------- | -------------  | -------------
-chapterId| Integer | 是 | 章节ID |
-
-- 返回结果
-
- 名称 | 类型 | 是否必须 | 描述 
------------- | ------------- | ------------- | ------------- 
-    |无
-
-
-- 示例
-
-``` json
-{
-    "code": 200,
-    "success": true,
-    "value": {
-       
-    }
-}
-```   
-
-### 3 修改章节信息
+### 2 修改章节信息
 > http://***.com/chapter/editChapter.json
 
 - 参数
@@ -87,7 +59,7 @@ bookId| Integer | 是  | 练习本ID
 }
 ```   
 
-### 4 根据练习本ID ， 查询该节点下所有章节信息
+### 3 根据练习本ID ， 查询该节点下所有章节信息
 > http://***.com/chapter/bookChapterList.json
 
 - 参数
@@ -100,9 +72,7 @@ bookId| Integer | 是 | 练习本ID
 
  名称 | 类型 | 是否必须 | 描述 
 ------------ | ------------- | ------------- | ------------- 
-id| Integer | 是 | 主键ID
-parentId| String| 是 | 父节点ID
-name| Integer | 是 | 章节名称
+chapterJson| String| 是 | 章节Json
 bookId| Integer | 是 | 练习本ID
 
 - 示例
@@ -112,11 +82,8 @@ bookId| Integer | 是 | 练习本ID
     "code": 200,
     "success": true,
     "value": {
-       "id":"",
-       "name":"",
-       "parentId":"",
-       "bookId":"",
-       "number":""
+       "chapterJson":"",
+       "bookId":""
     }
 }
 ``` 
