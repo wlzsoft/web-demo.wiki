@@ -10,7 +10,8 @@ bookId | Integer | 是 | 练习本ID
 name| String | 是 | 章节名称
 level| Integer | 是 | 章节层级
 parentId| Integer | 是 | 章节父ID
-sort| Integer | 是 | 排序
+sort| Integer | 是 | 同一层级的上一个节点的排序号
+isOpen| Integer| 是 | 是否公开试读
 isOpen| Integer| 是 | 是否公开试读
 
 - 返回结果
