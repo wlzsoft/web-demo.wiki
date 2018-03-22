@@ -45,7 +45,8 @@ bookId | Integer | 是 | 练习本ID
 name| String | 是 | 章节名称
 level| Integer | 是 | 章节层级
 parentId| Integer | 是 | 章节父ID
-sort| Integer | 是 | 排序
+sort| Integer | 是 | 新排序（如果没有变就是原值）
+oldSort| Integer | 是 | 旧排序号（如果没有变就是原值）
 isOpen| Integer| 是 | 是否公开试读
 
 - 返回结果
